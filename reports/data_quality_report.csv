@@ -1,0 +1,15 @@
+Dataset,Quality Rule,Status,Details
+Raw Job Postings,Unique Job Link,PASS,Duplicate job links: 0
+Cleaned Job Postings,Unique Job Link,PASS,Duplicate job links: 0
+Raw Job Postings,No Duplicate Records,PASS,Duplicate rows: 0
+Raw Job Skills,No Duplicate Records,PASS,Duplicate rows: 0
+Cleaned Job Postings,No Duplicate Records,PASS,Duplicate rows: 0
+Cleaned Job Skills,No Duplicate Records,PASS,Duplicate rows: 0
+Cleaned Job Postings,Valid Job Title,PASS,Missing job titles: 0
+Cleaned Job Postings,Valid Company,PASS,Missing company names: 0
+Cleaned Job Postings,Valid Job Location,PASS,Missing locations: 0
+Cleaned Job Skills,Valid Job Skills,PASS,Missing skills: 0
+Cleaned Job Postings,Valid Job Links,PASS,Invalid links: 0
+Cleaned Datasets,Referential Integrity,PASS,Skills records without matching job postings: 0
+Cleaned Job Postings,Valid Job Type,PASS,Missing job types: 0
+Cleaned Job Postings,Valid Job Level,PASS,Missing job levels: 0

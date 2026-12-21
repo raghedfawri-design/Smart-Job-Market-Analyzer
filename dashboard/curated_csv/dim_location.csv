@@ -1,0 +1,2050 @@
+location_id,job_location,is_remote
+1,"New Haven, CT",False
+2,"San Francisco, CA",False
+3,"New York, NY",False
+4,"Harrisburg, PA",False
+5,"Plano, TX",False
+6,"Chicago, IL",False
+7,"Boston, MA",False
+8,"Scranton, PA",False
+9,"Lake Buena Vista, FL",False
+10,"Sunnyvale, CA",False
+11,"Atlanta, GA",False
+12,"Pasadena, CA",False
+13,"Yorba Linda, CA",False
+14,"Wolverhampton, England, United Kingdom",False
+15,"Waterloo, Ontario, Canada",False
+16,"Austin, TX",False
+17,State College-DuBois Area,False
+18,"Minneapolis, MN",False
+19,"Mississippi, United States",False
+20,"Greenwood Village, CO",False
+21,"Palo Alto, CA",False
+22,"London, England, United Kingdom",False
+23,"St Louis, MO",False
+24,"Albany, NY",False
+25,"Fredericksburg, VA",False
+26,"Washington, DC",False
+27,"Waukesha, WI",False
+28,"Philadelphia, PA",False
+29,"Dallas, TX",False
+30,"Awsworth, England, United Kingdom",False
+31,"Port Hueneme, CA",False
+32,"Paris, TX",False
+33,"National, MD",False
+34,"West Lafayette, IN",False
+35,"Wembley, England, United Kingdom",False
+36,"Santa Clara, CA",False
+37,"Richmond, VA",False
+38,"Chantilly, VA",False
+39,"Winston-Salem, NC",False
+40,"Sheffield, England, United Kingdom",False
+41,"Seattle, WA",False
+42,"Cypress, CA",False
+43,"San Antonio, TX",False
+44,"Charlotte, NC",False
+45,"Georgia, United States",False
+46,"Indianapolis, IN",False
+47,"Houston, TX",False
+48,"California, United States",False
+49,"Duluth, MN",False
+50,"San Jose, CA",False
+51,"Arlington, VA",False
+52,"Columbus, OH",False
+53,"Mountain View, CA",False
+54,"Ashburn, VA",False
+55,"Maryville, TN",False
+56,"Joliet, IL",False
+57,"Alexandria, MN",False
+58,"Texas, United States",False
+59,"Sutton, England, United Kingdom",False
+60,"Pictou, Nova Scotia, Canada",False
+61,"Pittsburgh, PA",False
+62,"Hartford, CT",False
+63,"Temple Terrace, FL",False
+64,"Umatilla, OR",False
+65,"Bloomfield, CT",False
+66,"Charlottesville, VA",False
+67,"Silicon Valley, CA",False
+68,"Phoenix, AZ",False
+69,"McKinney, TX",False
+70,"Cincinnati, OH",False
+71,"New York, United States",False
+72,"Poughkeepsie, NY",False
+73,"Waco, TX",False
+74,"North Carolina, United States",False
+75,"Quincy, WA",False
+76,"Billerica, MA",False
+77,"Pleasanton, CA",False
+78,"Oakland, CA",False
+79,"West Haven, CT",False
+80,"Harrisonburg, VA",False
+81,"Belfast, Northern Ireland, United Kingdom",False
+82,"Richardson, TX",False
+83,"Melbourne, FL",False
+84,"Toronto, Ontario, Canada",False
+85,"Henrico, VA",False
+86,"Sacramento, CA",False
+87,"Harwell, England, United Kingdom",False
+88,"Omaha, NE",False
+89,"Fort Lauderdale, FL",False
+90,"Hoboken, NJ",False
+91,"Sterling, VA",False
+92,Buffalo-Niagara Falls Area,False
+93,"Littleton, CO",False
+94,"Leesburg, VA",False
+95,"Louisville, KY",False
+96,"Manassas, VA",False
+97,"Ridgefield, CT",False
+98,"Calgary, Alberta, Canada",False
+99,"Lafayette, CA",False
+100,"Alpharetta, GA",False
+101,"Flint, MI",False
+102,"Camden, NJ",False
+103,"Roswell, GA",False
+104,"Los Angeles, CA",False
+105,"Denver, CO",False
+106,"Lakeville, CT",False
+107,"Tacoma, WA",False
+108,"Medicine, NE",False
+109,"Detroit, MI",False
+110,"Montreal, Quebec, Canada",False
+111,"Fremont, CA",False
+112,"Orlando, FL",False
+113,"Chesterfield, England, United Kingdom",False
+114,"Melbourne, Victoria, Australia",False
+115,"McLean, VA",False
+116,Greater Houston,False
+117,"Nottingham, England, United Kingdom",False
+118,"Virginia Beach, VA",False
+119,"Birmingham, AL",False
+120,"Mill Valley, CA",False
+121,"Home, KS",False
+122,"Stamford, CT",False
+123,United States,False
+124,"Schaumburg, IL",False
+125,"Waltham, MA",False
+126,"Aurora, CO",False
+127,"Newark, NJ",False
+128,"Oklahoma City, OK",False
+129,"Kansas City, MO",False
+130,"Troy, MI",False
+131,"Prineville, OR",False
+132,"Coffeyville, KS",False
+133,Utica-Rome Area,False
+134,"Mason, OH",False
+135,"Santa Fe, NM",False
+136,"Cupertino, CA",False
+137,"Cardiff, Wales, United Kingdom",False
+138,"Columbia, SC",False
+139,"Irving, TX",False
+140,"Redmond, WA",False
+141,Brownsville Metropolitan Area,False
+142,"Leavenworth, KS",False
+143,"Brighton, CO",False
+144,"Bellevue, WA",False
+145,"Middletown, OH",False
+146,"Irvine, CA",False
+147,"Columbus, IN",False
+148,"Trenton, NJ",False
+149,"Tampa, FL",False
+150,"Pittsfield, MA",False
+151,"Brisbane, Queensland, Australia",False
+152,"Scott AFB, IL",False
+153,"Bristol, CT",False
+154,"Raleigh, NC",False
+155,"Springfield, VA",False
+156,"Glasgow, Scotland, United Kingdom",False
+157,"Medford, MA",False
+158,"Grimes, IA",False
+159,"Menlo Park, CA",False
+160,"Indiana, United States",False
+161,"Bristol, VA",False
+162,"Secaucus, NJ",False
+163,"Wollongong, New South Wales, Australia",False
+164,"Evanston, IL",False
+165,"San Mateo, CA",False
+166,"Fort Wayne, IN",False
+167,"Campbellton, New Brunswick, Canada",False
+168,"Hanover, PA",False
+169,"York, PA",False
+170,"Vancouver, British Columbia, Canada",False
+171,"Troy, MO",False
+172,"Prairie View, IL",False
+173,"West Midlands, England, United Kingdom",False
+174,"Canton, MA",False
+175,"Temple, TX",False
+176,"Titusville, FL",False
+177,"Newport News, VA",False
+178,"Salisbury, NC",False
+179,"Kingswood, New South Wales, Australia",False
+180,"Lafayette, LA",False
+181,"Carmel, IN",False
+182,"Norfolk, VA",False
+183,"Burlingame, CA",False
+184,"Uxbridge, England, United Kingdom",False
+185,"Buffalo, NY",False
+186,"Oxford, England, United Kingdom",False
+187,"Spring, TX",False
+188,"Atlantic City, NJ",False
+189,"Brevard County, FL",False
+190,"Miami, FL",False
+191,"Wilmington, DE",False
+192,"Bronx, NY",False
+193,"Las Vegas, NV",False
+194,"All, MO",False
+195,"Terre Haute, IN",False
+196,"Jacksonville, FL",False
+197,"Idaho, United States",False
+198,"Victoria, British Columbia, Canada",False
+199,"New Mexico, United States",False
+200,"Lacey, WA",False
+201,"Redwood City, CA",False
+202,"Shawnee, OK",False
+203,"Baskin, LA",False
+204,"Suwanee, GA",False
+205,"Ottawa, Ontario, Canada",False
+206,"Torrance, CA",False
+207,"West Palm Beach, FL",False
+208,"Marlborough, MA",False
+209,"Montana, United States",False
+210,"Oscoda, MI",False
+211,"Greater Sudbury, Ontario, Canada",False
+212,"Osseo, MN",False
+213,"West Deptford, NJ",False
+214,Greater Syracuse-Auburn Area,False
+215,"Cambridge, MA",False
+216,"Montgomery, AL",False
+217,"Reston, VA",False
+218,"Fayetteville, NC",False
+219,"Malvern, PA",False
+220,"Morristown, NJ",False
+221,"Hillsboro, OR",False
+222,"Chamblee, GA",False
+223,"Laurel, MD",False
+224,"Pendleton, OR",False
+225,"Holbrook, MA",False
+226,"New York County, NY",False
+227,"Lansdale, PA",False
+228,"Auburndale, FL",False
+229,"Jersey City, NJ",False
+230,"Carlisle Barracks, PA",False
+231,"Oklahoma, United States",False
+232,"Richmond Hill, Ontario, Canada",False
+233,"Tupelo, MS",False
+234,"Greenwich, CT",False
+235,"Long Beach, CA",False
+236,"Des Moines, IA",False
+237,"Spruce Grove, Alberta, Canada",False
+238,"North Andover, MA",False
+239,"Sydney, New South Wales, Australia",False
+240,"Norcross, GA",False
+241,"Concord, CA",False
+242,"Elizabeth, NJ",False
+243,"Rock Island, IL",False
+244,"Beloit, WI",False
+245,"Palm Bay, FL",False
+246,"Annapolis Junction, MD",False
+247,"Malta, NY",False
+248,"Northbrook, IL",False
+249,"Midland, MI",False
+250,"North Bethesda, MD",False
+251,"Emeryville, CA",False
+252,"Herndon, VA",False
+253,"Bentonville, AR",False
+254,"Wabasha, MN",False
+255,"Bismarck, ND",False
+256,"Edinburgh, Scotland, United Kingdom",False
+257,"Santa Monica, CA",False
+258,"Berkeley Heights, NJ",False
+259,"Manchester, England, United Kingdom",False
+260,"Newark, OH",False
+261,"Tysons Corner, VA",False
+262,"Telford, England, United Kingdom",False
+263,"Bloomington, IN",False
+264,"Perth, Western Australia, Australia",False
+265,"Tennessee, United States",False
+266,"Augusta, GA",False
+267,"Gaithersburg, MD",False
+268,"Worcester, MA",False
+269,"Winnipeg, Manitoba, Canada",False
+270,"Darlington, England, United Kingdom",False
+271,"Madison, WI",False
+272,"Boulder, CO",False
+273,"London, Ontario, Canada",False
+274,"Laughlin AFB, TX",False
+275,"Milpitas, CA",False
+276,"Cherry Hill, NJ",False
+277,"San Bruno, CA",False
+278,"Orange, CA",False
+279,"Rahway, NJ",False
+280,"South Bend, IN",False
+281,"Bromley, England, United Kingdom",False
+282,"Baltimore, MD",False
+283,"Kennesaw, GA",False
+284,"Columbia, MO",False
+285,"Fort Campbell North, KY",False
+286,"Suitland, MD",False
+287,"Marblehead, MA",False
+288,"San Ramon, CA",False
+289,"Springfield, MA",False
+290,"Fremont, OH",False
+291,"Manchester, NH",False
+292,"Birmingham, England, United Kingdom",False
+293,"Goodlettsville, TN",False
+294,"Granton, Ontario, Canada",False
+295,New York City Metropolitan Area,False
+296,"Basildon, England, United Kingdom",False
+297,"Indian Head, MD",False
+298,"Granby, Quebec, Canada",False
+299,"Abbott, TX",False
+300,"Erlanger, KY",False
+301,"Rochester, MN",False
+302,"Springfield, Massachusetts Metropolitan Area",False
+303,"Luton, England, United Kingdom",False
+304,"Peridot, AZ",False
+305,"Norwell, MA",False
+306,"Findlay, OH",False
+307,"Lockbourne, OH",False
+308,"Dover, DE",False
+309,"El Segundo, CA",False
+310,"Fairfax County, VA",False
+311,"Kentucky, United States",False
+312,"Ontario, Canada",False
+313,Atlanta Metropolitan Area,False
+314,"Harrogate, England, United Kingdom",False
+315,"Raritan, NJ",False
+316,"Adelaide, South Australia, Australia",False
+317,"Carbondale, IL",False
+318,"Somerville, MA",False
+319,"Gardnerville, NV",False
+320,"Eastleigh, England, United Kingdom",False
+321,"Westford, MA",False
+322,"Spokane Valley, WA",False
+323,"Northern, VA",False
+324,"Roy, UT",False
+325,"Fort Worth, TX",False
+326,"Boyers, PA",False
+327,"Salt Lake City, UT",False
+328,"Livermore, CA",False
+329,"Queens, NY",False
+330,"Edison, NJ",False
+331,"Williamsport, PA",False
+332,"Kauai County, HI",False
+333,"O'Fallon, MO",False
+334,"Bettendorf, IA",False
+335,"Annapolis, MD",False
+336,"Antioch, CA",False
+337,San Francisco Bay Area,False
+338,"Marietta, GA",False
+339,"Carmel Valley, CA",False
+340,"Cleveland, OH",False
+341,"Palatine, IL",False
+342,"Durham, NC",False
+343,"Aberdeen, Scotland, United Kingdom",False
+344,"Saint John, New Brunswick, Canada",False
+345,"Overland, MO",False
+346,"Fort Meade, MD",False
+347,"Seneca, PA",False
+348,"Warwick, England, United Kingdom",False
+349,"Nashville, TN",False
+350,"Portland, OR",False
+351,"Brooklyn, NY",False
+352,"Fort Huachuca, AZ",False
+353,"Itasca, IL",False
+354,"Needham, MA",False
+355,"Southampton, England, United Kingdom",False
+356,"Frisco, TX",False
+357,"United, PA",False
+358,"Lexington Park, MD",False
+359,"Lavista, WA",False
+360,"King of Prussia, PA",False
+361,"Sauget, IL",False
+362,"Bay Point, CA",False
+363,"Siloam Springs, AR",False
+364,"Hawthorne, CA",False
+365,"Ithaca, NY",False
+366,"Milton Keynes, England, United Kingdom",False
+367,"Wichita Falls, TX",False
+368,"Kohler, WI",False
+369,"Lewisham, England, United Kingdom",False
+370,"Newport Beach, CA",False
+371,"Watauga, TX",False
+372,"Hilliard, OH",False
+373,"Cairo, NY",False
+374,"Concord, NH",False
+375,"Wilmington, MA",False
+376,"Massachusetts, United States",False
+377,"Chevy Chase, MD",False
+378,"Decatur, GA",False
+379,"Sandwich, England, United Kingdom",False
+380,"Halifax, Nova Scotia, Canada",False
+381,"Maple Grove, MN",False
+382,"Richland, WA",False
+383,"New Jersey, United States",False
+384,"Illinois, United States",False
+385,"Northampton, England, United Kingdom",False
+386,"Bexley, OH",False
+387,"Quincy, MA",False
+388,"Edmonton, Alberta, Canada",False
+389,"Lawrenceville, GA",False
+390,"Purchase, NY",False
+391,"Lewisville, TX",False
+392,"Gulf Breeze, FL",False
+393,"Macclesfield, England, United Kingdom",False
+394,"Hammersmith, England, United Kingdom",False
+395,"District of Columbia, United States",False
+396,"Patuxent River, MD",False
+397,"Landover, MD",False
+398,"Bethesda, MD",False
+399,"Melrose, MA",False
+400,"Thorofare, NJ",False
+401,"Pensacola, FL",False
+402,"Neenah, WI",False
+403,"Amherst, MA",False
+404,"Murphy, TX",False
+405,"Bluffton, OH",False
+406,"St-Hubert, Quebec, Canada",False
+407,"Merritt Island, FL",False
+408,"The Dalles, OR",False
+409,"Kamloops, British Columbia, Canada",False
+410,"Hemlock, MI",False
+411,"Johnstown, PA",False
+412,"Jamaica, NY",False
+413,"Michigan Center, MI",False
+414,"Wentworth, England, United Kingdom",False
+415,"Rockville, MD",False
+416,"Washington, United States",False
+417,"Fort Morgan, CO",False
+418,"Redbridge, Ontario, Canada",False
+419,"Liverpool, New South Wales, Australia",False
+420,"Maryland, United States",False
+421,"Pennsylvania, United States",False
+422,"Southfield, MI",False
+423,"Hoboken, NY",False
+424,"Teaneck, NJ",False
+425,"Thunder Bay, Ontario, Canada",False
+426,"Fort Belvoir, VA",False
+427,"Triangle, NC",False
+428,"Hook, England, United Kingdom",False
+429,"Knoxville, TN",False
+430,"Lawton, OK",False
+431,"Ardmore, OK",False
+432,"Whitehall, OH",False
+433,"Salisbury, MD",False
+434,"Aiken, SC",False
+435,"Millburn, NJ",False
+436,"Rosemont, IL",False
+437,"Sioux City, IA",False
+438,"Edgewood, KY",False
+439,"Pine Ridge, SD",False
+440,"Vancouver, WA",False
+441,"Bristol, England, United Kingdom",False
+442,"Fort Gordon, GA",False
+443,"Banbridge, Northern Ireland, United Kingdom",False
+444,"Glenwood Springs, CO",False
+445,San Diego Metropolitan Area,False
+446,"Yorkville, IL",False
+447,"Paducah, KY",False
+448,"Virginia, United States",False
+449,"Shalimar, FL",False
+450,"Concord, NC",False
+451,"Manhattan, NY",False
+452,"Colorado Springs, CO",False
+453,"Topeka, KS",False
+454,"Parsippany, NJ",False
+455,"Memphis, TN",False
+456,"Chestnut Hill, MA",False
+457,"Bend, OR",False
+458,"Culver City, CA",False
+459,"Council Bluffs, IA",False
+460,"Milwaukee, WI",False
+461,"England, United Kingdom",False
+462,"Parkville, Victoria, Australia",False
+463,"Alexandria, VA",False
+464,"Guildford, England, United Kingdom",False
+465,"Madison, NJ",False
+466,"Sumter, SC",False
+467,"Minnesota, United States",False
+468,"Louisiana, United States",False
+469,"Plymouth, MI",False
+470,"Bannockburn, IL",False
+471,"Davidson, NC",False
+472,"Boscobel, WI",False
+473,"Novato, CA",False
+474,"Drummondville, Quebec, Canada",False
+475,"Hayward, CA",False
+476,"Dublin, CA",False
+477,"Juno Beach, FL",False
+478,"Iselin, NJ",False
+479,"Kennewick, WA",False
+480,"Brooklyn Park, MN",False
+481,"Bemidji, MN",False
+482,"Pennington, NJ",False
+483,"Charleston, SC",False
+484,"Lake County, IL",False
+485,"Lakeland, FL",False
+486,"Canberra, Australian Capital Territory, Australia",False
+487,"Roanoke, VA",False
+488,"Santa Ana, CA",False
+489,"Woodbridge, NJ",False
+490,"Greater Lincoln Area, United Kingdom",False
+491,"Fostoria, OH",False
+492,"Anamosa, IA",False
+493,"Marietta, OK",False
+494,"Slough, England, United Kingdom",False
+495,"St Clair, MI",False
+496,"San Diego, CA",False
+497,"Andover, MA",False
+498,Nashville Metropolitan Area,False
+499,"Rochester, NY",False
+500,"Hudson, NH",False
+501,"Princeton, NJ",False
+502,"Kings Langley, England, United Kingdom",False
+503,"Bedford, Quebec, Canada",False
+504,"North Conway, NH",False
+505,"Lexington, MA",False
+506,"Newport, DE",False
+507,"Evansville, IN",False
+508,"New Castle, DE",False
+509,"Keene, NH",False
+510,"Belton, TX",False
+511,"Egg Harbor, NJ",False
+512,"Madison, IL",False
+513,"Kansas, United States",False
+514,"Hanover, Ontario, Canada",False
+515,"Hunt Valley, MD",False
+516,"Racine, WI",False
+517,"Southlake, TX",False
+518,"Lawrenceville, NJ",False
+519,"Dearborn, MI",False
+520,"Yellowknife, Northwest Territories, Canada",False
+521,"Vernon, British Columbia, Canada",False
+522,"Beaumont, TX",False
+523,"Markham, Ontario, Canada",False
+524,"Yuma, AZ",False
+525,"Grand Junction, CO",False
+526,"Peabody, MA",False
+527,"Little Chute, WI",False
+528,"Columbia, MD",False
+529,"Las Cruces, NM",False
+530,"Mississauga, Ontario, Canada",False
+531,"Albany, CA",False
+532,"Urbancrest, OH",False
+533,"Davis, CA",False
+534,"Woburn, MA",False
+535,"Cicero, IL",False
+536,"Rockford, IL",False
+537,"Temiskaming Shores, Ontario, Canada",False
+538,"Abbotsford, British Columbia, Canada",False
+539,"Gordon, GA",False
+540,"Olean, NY",False
+541,"Québec, Quebec, Canada",False
+542,"Belleville, Ontario, Canada",False
+543,"El Dorado Hills, CA",False
+544,"DeKalb, IL",False
+545,"Dunfermline, Scotland, United Kingdom",False
+546,"Troy, NY",False
+547,"Osage Beach, MO",False
+548,"Grand Rapids, MI",False
+549,"Arlington, TX",False
+550,"Uriarra Village, Australian Capital Territory, Australia",False
+551,"Baton Rouge, LA",False
+552,"Newport, KY",False
+553,"Mexico City, Mexico",False
+554,"Huntsville, AL",False
+555,"Renfrew, Ontario, Canada",False
+556,"Pipestone, MN",False
+557,"McAllen, TX",False
+558,"Winchester, VA",False
+559,"Hawaii, United States",False
+560,"Aldie, VA",False
+561,"New Home, MO",False
+562,"Scottsdale, AZ",False
+563,"Tulsa, OK",False
+564,"Farmington, MI",False
+565,"Grove City, OH",False
+566,"Antrim, Northern Ireland, United Kingdom",False
+567,"Southwark, England, United Kingdom",False
+568,"Batavia, NY",False
+569,"Calhan, CO",False
+570,"Jupiter, FL",False
+571,"Norwich, CT",False
+572,"Ohio City, OH",False
+573,"Colchester, England, United Kingdom",False
+574,Greater Richmond Region,False
+575,"Blacksburg, VA",False
+576,"Hamden, CT",False
+577,"Evans, CO",False
+578,"Cramlington, England, United Kingdom",False
+579,"Carlsbad, CA",False
+580,"Silver Spring, MD",False
+581,"Brampton, Ontario, Canada",False
+582,"Inver Grove Heights, MN",False
+583,"Tallahassee, FL",False
+584,"Bridgewater, NJ",False
+585,"Lyndhurst, NJ",False
+586,"Elk Grove, CA",False
+587,"Patchogue, NY",False
+588,"Norway, ME",False
+589,"Short Hills, NJ",False
+590,"Hampton, VA",False
+591,"Mercer Island, WA",False
+592,"Hampshire, England, United Kingdom",False
+593,"Piscataway, NJ",False
+594,"Summit, NJ",False
+595,"Leeds, England, United Kingdom",False
+596,"North Chicago, IL",False
+597,"Fairfield, CA",False
+598,"Coppell, TX",False
+599,Greater Boston,False
+600,"Chatsworth, CA",False
+601,"College Station, TX",False
+602,"Biddeford, ME",False
+603,"Mount Vernon, OH",False
+604,"Albuquerque, NM",False
+605,"North Providence, RI",False
+606,"Rooty Hill, New South Wales, Australia",False
+607,"North Kansas City, MO",False
+608,"Mentor, OH",False
+609,"Kelowna, British Columbia, Canada",False
+610,"St-Jean-Sur-Richelieu, Quebec, Canada",False
+611,"Kirkland, Quebec, Canada",False
+612,"Florida, United States",False
+613,"Framingham, MA",False
+614,"Cary, NC",False
+615,"Elkhart, IN",False
+616,"Providence, RI",False
+617,"Brighton, England, United Kingdom",False
+618,"Ramsey, NJ",False
+619,"Burwood East, Victoria, Australia",False
+620,"Stillwater, MN",False
+621,"Longueuil, Quebec, Canada",False
+622,"Brisbane City, Queensland, Australia",False
+623,"Bradenton, FL",False
+624,"St Paul, MN",False
+625,"Aberdeen Proving Ground, MD",False
+626,"Greensboro, NC",False
+627,Metro Jacksonville,False
+628,Greater Sydney Area,False
+629,"Grand Prairie, TX",False
+630,"Eagan, MN",False
+631,"Norwalk, CT",False
+632,"Sykesville, MD",False
+633,"Whiteley, England, United Kingdom",False
+634,"Barron, WI",False
+635,"Lake Forest, IL",False
+636,"Mount Pleasant, WI",False
+637,"Reno, NV",False
+638,Greater Tucson Area,False
+639,"Lubbock, TX",False
+640,"Scottsbluff, NE",False
+641,"Jeannette, PA",False
+642,"Rensselaer County, NY",False
+643,"Stoke-on-Trent, England, United Kingdom",False
+644,Louisville Metropolitan Area,False
+645,"Bradevelt, NJ",False
+646,"Rochester, New York Metropolitan Area",False
+647,"Beaverton, OR",False
+648,"Rochester, MI",False
+649,"Foxborough, MA",False
+650,Des Moines Metropolitan Area,False
+651,"Ogden, UT",False
+652,"Charleroi, PA",False
+653,"Sun Prairie, WI",False
+654,"Johnston, IA",False
+655,"Danbury, CT",False
+656,"Shepherdsville, KY",False
+657,"Shakopee, MN",False
+658,"Lancaster, PA",False
+659,"Beavercreek, OH",False
+660,"Englewood, CO",False
+661,Dallas-Fort Worth Metroplex,False
+662,"New Orleans, LA",False
+663,"Courtenay, British Columbia, Canada",False
+664,"San Leandro, CA",False
+665,"Sacramento County, CA",False
+666,"Alameda, CA",False
+667,"Kenner, LA",False
+668,"Boca Raton, FL",False
+669,"Windsor, Ontario, Canada",False
+670,"Fairfax, VA",False
+671,"Warren, MI",False
+672,"Croydon, England, United Kingdom",False
+673,"Kettering, OH",False
+674,"City of London, England, United Kingdom",False
+675,"Avon, OH",False
+676,"Garland, TX",False
+677,"Allentown, PA",False
+678,"Honolulu, HI",False
+679,"Portland, ME",False
+680,"Jacksonville, AR",False
+681,"Overland Park, KS",False
+682,Greater Montreal Metropolitan Area,False
+683,"Anaheim, CA",False
+684,"Charleston, WV",False
+685,"Oceanside, CA",False
+686,"Syracuse, NY",False
+687,"South San Francisco, CA",False
+688,"Elk Grove Village, IL",False
+689,"Mount Clemens, MI",False
+690,"London, IN",False
+691,"Whippany, NJ",False
+692,"Columbus, Ohio Metropolitan Area",False
+693,"Woonsocket, RI",False
+694,"Warren, NJ",False
+695,"Bromley-by-Bow, England, United Kingdom",False
+696,"Missouri, United States",False
+697,"Little Rock, AR",False
+698,"Elmhurst, IL",False
+699,"Oakbrook Terrace, IL",False
+700,"Aurora, IL",False
+701,"Gardena, CA",False
+702,"Melville, NC",False
+703,"St Josephs, Newfoundland and Labrador, Canada",False
+704,"Falls Church, VA",False
+705,"Kirkland, WA",False
+706,"DeKalb County, GA",False
+707,"Chattanooga, TN",False
+708,"Utah, United States",False
+709,"Lawrence, MA",False
+710,"Burbank, CA",False
+711,"Readington Township, NJ",False
+712,"Morgantown, WV",False
+713,"Newcastle upon Tyne, England, United Kingdom",False
+714,"Worthing, England, United Kingdom",False
+715,"Lincoln, NE",False
+716,"Huntington, WV",False
+717,"Cambridge, England, United Kingdom",False
+718,"Oxnard, CA",False
+719,"West Des Moines, IA",False
+720,"Oak Brook, IL",False
+721,"Myrtle Beach, SC",False
+722,"Upminster, England, United Kingdom",False
+723,"Warsaw, IN",False
+724,"White Plains, NY",False
+725,"Location, WV",False
+726,"Naperville, IL",False
+727,"Union City, CA",False
+728,"Gatineau, Quebec, Canada",False
+729,"Abbots Salford, England, United Kingdom",False
+730,"Prince Albert, Saskatchewan, Canada",False
+731,"Rincon, GA",False
+732,"Tucson, AZ",False
+733,"Lansing, MI",False
+734,"Offutt Air Force Base, NE",False
+735,"Wake Forest, NC",False
+736,"Guelph, Ontario, Canada",False
+737,"Reading, PA",False
+738,"Lehi, UT",False
+739,"Franklin Lakes, NJ",False
+740,"Northborough, MA",False
+741,"Burlington, NJ",False
+742,"Oak Ridge, TN",False
+743,"Franklin, TN",False
+744,"Noosa, Queensland, Australia",False
+745,"East Rancho Dominguez, CA",False
+746,"Eugene, OR",False
+747,"Carlisle, IA",False
+748,"Birmingham, MI",False
+749,"Dauphin County, PA",False
+750,"Quantico, VA",False
+751,"Deerfield, IL",False
+752,"Montvale, NJ",False
+753,"Westerville, OH",False
+754,"South Plainfield, NJ",False
+755,"Liverpool, England, United Kingdom",False
+756,"Rye Brook, NY",False
+757,"Newark, DE",False
+758,"West Orange, NJ",False
+759,"Niagara Falls, Ontario, Canada",False
+760,"Woodbridge, VA",False
+761,"Westlake Village, CA",False
+762,"Coral Gables, FL",False
+763,"St. Catharines, Ontario, Canada",False
+764,"Kentville, Nova Scotia, Canada",False
+765,"San Antonio, Texas Metropolitan Area",False
+766,"Valparaiso, IN",False
+767,"Riverwoods, IL",False
+768,"Hastings, MN",False
+769,"Bethlehem, PA",False
+770,"Dayton, OH",False
+771,"Bedford, TX",False
+772,"Coolangatta, Queensland, Australia",False
+773,"Southam, England, United Kingdom",False
+774,"Blue Bell, PA",False
+775,"Norristown, PA",False
+776,"Bala-Cynwyd, PA",False
+777,"New Providence, NJ",False
+778,"Moorhead, MN",False
+779,"West Chicago, IL",False
+780,"Kentwood, MI",False
+781,"Rancho Cucamonga, CA",False
+782,"Aylmer, Ontario, Canada",False
+783,"Canary Wharf, England, United Kingdom",False
+784,"Earth City, MO",False
+785,"Tarrytown, NY",False
+786,"Des Plaines, IL",False
+787,"Hershey, PA",False
+788,"Kitchener, Ontario, Canada",False
+789,"Collinsville, IL",False
+790,"North Vancouver, British Columbia, Canada",False
+791,"Portland, Oregon Metropolitan Area",False
+792,"Farnborough, England, United Kingdom",False
+793,"Wilmington, NC",False
+794,"Edinburgh City, Scotland, United Kingdom",False
+795,"Victoria, Australia",False
+796,"Auburn Hills, MI",False
+797,"Wayne, PA",False
+798,"Delaware, OH",False
+799,"Wichita, KS",False
+800,"Burlington, MA",False
+801,"Brookhaven, GA",False
+802,"Bridgewater Township, NJ",False
+803,"Allendale, NJ",False
+804,"Livonia, MI",False
+805,"Daytona Beach, FL",False
+806,"Moorgate, England, United Kingdom",False
+807,"Collegeville, PA",False
+808,"Westmont, IL",False
+809,"Missoula, MT",False
+810,"Newport, Wales, United Kingdom",False
+811,"Tempe, AZ",False
+812,"St. Louis City County, MO",False
+813,"Cheltenham, England, United Kingdom",False
+814,"Miami Beach, FL",False
+815,"Grapevine, TX",False
+816,"South Jordan, UT",False
+817,"Greer, SC",False
+818,"Provo, UT",False
+819,"Azusa, CA",False
+820,"Derby, England, United Kingdom",False
+821,"Exeter, England, United Kingdom",False
+822,"Michigan, United States",False
+823,"Roanoke, TX",False
+824,"Westbrook, ME",False
+825,"Addison, TX",False
+826,"Redondo Beach, CA",False
+827,"Jefferson City, MO",False
+828,Greater Lansing,False
+829,"Beaupré, Quebec, Canada",False
+830,"Roseland, NJ",False
+831,"Gloucester, England, United Kingdom",False
+832,"Lima, OH",False
+833,"O'Fallon, IL",False
+834,"Norfolk, NE",False
+835,"Lowell, MA",False
+836,"Roseville, CA",False
+837,"San Bernardino, CA",False
+838,"Marlow, England, United Kingdom",False
+839,"Hamilton, Ontario, Canada",False
+840,"Hazlet, NJ",False
+841,"Bozeman, MT",False
+842,"Parramatta, New South Wales, Australia",False
+843,"Burlington County, NJ",False
+844,"St Leonards, New South Wales, Australia",False
+845,"Ashbourne, England, United Kingdom",False
+846,"Ann Arbor, MI",False
+847,"East Hanover, NJ",False
+848,"Carrollton, TX",False
+849,"South Orange, NJ",False
+850,"Montclair, NJ",False
+851,"Wayne, NE",False
+852,"Cheyenne, WY",False
+853,"Westerly, RI",False
+854,"Macquarie Park, New South Wales, Australia",False
+855,"Morrisville, NC",False
+856,"Ilford, England, United Kingdom",False
+857,"Simcoe, Ontario, Canada",False
+858,"Boydton, VA",False
+859,"Frankfort, KY",False
+860,"Hamilton, NJ",False
+861,"Fargo, ND",False
+862,Honolulu Metropolitan Area,False
+863,"Altamonte Springs, FL",False
+864,"Daly City, CA",False
+865,"Mechanicsville, VA",False
+866,"Macon, GA",False
+867,"Sunbury-on-Thames, England, United Kingdom",False
+868,"Lexington, KY",False
+869,"Horsham, PA",False
+870,"North Township, IN",False
+871,"Santa Fe Springs, CA",False
+872,"Loudoun County, VA",False
+873,"Fort Smith, AR",False
+874,"Willoughby, OH",False
+875,"Arlington Heights, IL",False
+876,"Springfield, MO",False
+877,"El Paso, TX",False
+878,"Ankeny, IA",False
+879,"Granite City, IL",False
+880,"Boise, ID",False
+881,"Farmington, ME",False
+882,"Topsham, ME",False
+883,"Inverkeithing, Scotland, United Kingdom",False
+884,"Seaton, England, United Kingdom",False
+885,"South Venice, FL",False
+886,Salt Lake City Metropolitan Area,False
+887,"Longmont, CO",False
+888,"Maine, United States",False
+889,"Eastern Creek, New South Wales, Australia",False
+890,"Portage, IN",False
+891,"Aiea, HI",False
+892,"King's Cross, England, United Kingdom",False
+893,"Anchorage, AK",False
+894,"Coos Bay, OR",False
+895,"Weehawken, NJ",False
+896,"Flower Mound, TX",False
+897,"Lebanon, OR",False
+898,"Van Loon, IN",False
+899,"Eagle Mountain, UT",False
+900,"Rocklin, CA",False
+901,"Fairborn, OH",False
+902,"Orangeburg, SC",False
+903,"Bandon, OR",False
+904,"Fairbanks, AK",False
+905,"Greenbelt, MD",False
+906,"New South Wales, Australia",False
+907,Greater Hartford,False
+908,"Jackson, MS",False
+909,"Northridge, CA",False
+910,"Frederick, MD",False
+911,"Plainfield, IL",False
+912,"Marlton, NJ",False
+913,"Preston, England, United Kingdom",False
+914,"Rolling Meadows, IL",False
+915,Denver Metropolitan Area,False
+916,"Ohio, United States",False
+917,"Lakewood, CO",False
+918,"Mansfield, MA",False
+919,"Montréal-Est, Quebec, Canada",False
+920,"Jena, LA",False
+921,"Ladson, SC",False
+922,"Fort Myers, FL",False
+923,"Fort Collins, CO",False
+924,Washington DC-Baltimore Area,False
+925,Knoxville Metropolitan Area,False
+926,"Ellicott City, MD",False
+927,"Savannah, GA",False
+928,"Tucker, GA",False
+929,"Windsor, CO",False
+930,"Riverside, CA",False
+931,"Runcorn, England, United Kingdom",False
+932,"Maryland Heights, MO",False
+933,"Cuyahoga Falls, OH",False
+934,"Okemos, MI",False
+935,"Somerset, NJ",False
+936,"St-Hyacinthe, Quebec, Canada",False
+937,"Stockport, England, United Kingdom",False
+938,"Fairfield, NJ",False
+939,"Lisle, IL",False
+940,"Norco, CA",False
+941,"Los Lunas, NM",False
+942,"Florham Park, NJ",False
+943,"Layton, UT",False
+944,"Fall River, MA",False
+945,"Monroe County, NY",False
+946,"Scotland, United Kingdom",False
+947,"Hot Springs, AR",False
+948,"Minnetonka, MN",False
+949,"New Hyde Park, NY",False
+950,"Renton, WA",False
+951,"Federal Way, WA",False
+952,"Rosemead, CA",False
+953,"Cedar Rapids, IA",False
+954,"Parkville, MD",False
+955,"Burlington, VT",False
+956,"Hill Air Force Base, UT",False
+957,"Cannon Hill, Queensland, Australia",False
+958,"Saskatoon, Saskatchewan, Canada",False
+959,"Montpelier, VT",False
+960,"Ridgeland, MS",False
+961,"Whitley, England, United Kingdom",False
+962,"Chandler, AZ",False
+963,"Bedford, MA",False
+964,"Westlake, TX",False
+965,"Natick, MA",False
+966,"Edmond, OK",False
+967,"York, England, United Kingdom",False
+968,"Onalaska, WI",False
+969,Greater Chicago Area,False
+970,"South Hill, VA",False
+971,"Belfast, ME",False
+972,"Valleyview, OH",False
+973,"Sanford, ME",False
+974,"Scarborough, ME",False
+975,"Hackensack, NJ",False
+976,"Malton, England, United Kingdom",False
+977,"Carnegie, PA",False
+978,"Dubuque, IA",False
+979,"Rockport, ME",False
+980,"Granville, OH",False
+981,"Oakville, Ontario, Canada",False
+982,"Lincoln City, OR",False
+983,"Woodbury, NY",False
+984,"Monroeville, PA",False
+985,"Aberdeen, MD",False
+986,"Blacksburg, SC",False
+987,"Port Melbourne, Victoria, Australia",False
+988,"Hicksville, NY",False
+989,"Exton, PA",False
+990,"Cole Harbour, Nova Scotia, Canada",False
+991,"Asbestos, Quebec, Canada",False
+992,Greater Minneapolis-St. Paul Area,False
+993,"Duluth, GA",False
+994,"Deer Lake, Newfoundland and Labrador, Canada",False
+995,"Napa, CA",False
+996,"Taunton, MA",False
+997,"Pewaukee, WI",False
+998,"London Area, United Kingdom",False
+999,"Eden Prairie, MN",False
+1000,"San Dimas, CA",False
+1001,"Lakeshore, Ontario, Canada",False
+1002,"North York, Ontario, Canada",False
+1003,"Mascot, New South Wales, Australia",False
+1004,"Rhode Island, United States",False
+1005,Charlotte Metro,False
+1006,"Martinsburg, WV",False
+1007,"Costa Mesa, CA",False
+1008,"Mooresville, NC",False
+1009,"Brown Deer, WI",False
+1010,"Centennial, CO",False
+1011,"Wright-Patterson Air Force Base, OH",False
+1012,"Beverly Hills, CA",False
+1013,"Worth, IL",False
+1014,"Crawley, England, United Kingdom",False
+1015,"Burnaby, British Columbia, Canada",False
+1016,"Blue Ash, OH",False
+1017,"Warner Robins, GA",False
+1018,"Peachtree City, GA",False
+1019,"Longford, England, United Kingdom",False
+1020,"Glastonbury, CT",False
+1021,Greater Cleveland,False
+1022,"La Vergne, TN",False
+1023,"Fort Mill, SC",False
+1024,"Erwin, TN",False
+1025,Greater Orlando,False
+1026,"West Sacramento, CA",False
+1027,"New Philadelphia, OH",False
+1028,"Wayzata, MN",False
+1029,"Holland Park, England, United Kingdom",False
+1030,"Worcester, England, United Kingdom",False
+1031,"Dulles Town Center, VA",False
+1032,"Albany, GA",False
+1033,"Hanover, MD",False
+1034,"Ontario, CA",False
+1035,"Salem, OR",False
+1036,"Providence, VA",False
+1037,"Denver, NC",False
+1038,"Salford Quays, England, United Kingdom",False
+1039,"San Francisco County, CA",False
+1040,"Connecticut, United States",False
+1041,"Juárez, Chihuahua, Mexico",False
+1042,"Glendale, CA",False
+1043,"Red Bank, NJ",False
+1044,"Monterey Park, CA",False
+1045,"Chelsea, MA",False
+1046,"South Euclid, OH",False
+1047,"Stanford, CA",False
+1048,"Johnston, RI",False
+1049,"Balcatta, Western Australia, Australia",False
+1050,"Sioux Falls, SD",False
+1051,"Appleton, WI",False
+1052,"Bedford, England, United Kingdom",False
+1053,"Middleburg Heights, OH",False
+1054,"Tinton Falls, NJ",False
+1055,"St. Louis County, MO",False
+1056,"Ashford, England, United Kingdom",False
+1057,"Dorval, Quebec, Canada",False
+1058,"Tijuana, Baja California, Mexico",False
+1059,"Plymouth, MN",False
+1060,"Doncaster, England, United Kingdom",False
+1061,"St Petersburg, FL",False
+1062,"Owings Mills, MD",False
+1063,"Bracknell, England, United Kingdom",False
+1064,"Greenville, SC",False
+1065,"Carson, CA",False
+1066,"Catonsville, MD",False
+1067,"New Brunswick, NJ",False
+1068,"Deerfield Beach, FL",False
+1069,"Lynnwood, WA",False
+1070,"Wythall, England, United Kingdom",False
+1071,"Little London, England, United Kingdom",False
+1072,"Wellesley Hills, MA",False
+1073,"Monroe, NJ",False
+1074,"Riverside, RI",False
+1075,"Solihull, England, United Kingdom",False
+1076,"Haddenham, England, United Kingdom",False
+1077,"Derbyshire, England, United Kingdom",False
+1078,"Jeffersonville, IN",False
+1079,"Southbank, Victoria, Australia",False
+1080,"Florence, SC",False
+1081,Greater Philadelphia,False
+1082,"Athens, GA",False
+1083,"Mendota Heights, MN",False
+1084,"Maidenhead, England, United Kingdom",False
+1085,"Woodbury, MN",False
+1086,"Nebraska, United States",False
+1087,"Cottage Grove, MN",False
+1088,"Fleet Street, England, United Kingdom",False
+1089,"Cambridge, Ontario, Canada",False
+1090,"Lynwood, CA",False
+1091,"Houghton, England, United Kingdom",False
+1092,"High Point, NC",False
+1093,"Lake Oswego, OR",False
+1094,"Orange, New South Wales, Australia",False
+1095,"Placentia, CA",False
+1096,"Crewe, England, United Kingdom",False
+1097,"Broomfield, CO",False
+1098,"Peterborough, England, United Kingdom",False
+1099,"Colorado, United States",False
+1100,"Fullerton, CA",False
+1101,"Berwyn, PA",False
+1102,"Brookfield, WI",False
+1103,"Maplewood, MN",False
+1104,"Stratford, CT",False
+1105,"Cheshire West and Chester, England, United Kingdom",False
+1106,"Westborough, MA",False
+1107,"Manchester, MI",False
+1108,"Maumee, OH",False
+1109,"Leduc, Alberta, Canada",False
+1110,"Olive Branch, MS",False
+1111,"Anoka, MN",False
+1112,Greensboro--Winston-Salem--High Point Area,False
+1113,"Fishers, IN",False
+1114,"Hollywood, FL",False
+1115,"Roseville, MN",False
+1116,"Copper Canyon, TX",False
+1117,"Leicester, England, United Kingdom",False
+1118,"Beverly, NJ",False
+1119,"The College of New Jersey, NJ",False
+1120,"Milwaukee County, WI",False
+1121,"Nashua, NH",False
+1122,"Branchville, NJ",False
+1123,"Toledo, OH",False
+1124,"Superior, MI",False
+1125,"Merrimack, NH",False
+1126,"Gwinnett County, GA",False
+1127,"Newburgh, NY",False
+1128,"Iowa, IA",False
+1129,"Hatfield, PA",False
+1130,"Chesterfield, VA",False
+1131,"Richfield, MN",False
+1132,"Australian Capital Territory, Australia",False
+1133,"West Chester, PA",False
+1134,"Freehold, NJ",False
+1135,"Sellersville, PA",False
+1136,"North Yorkshire, England, United Kingdom",False
+1137,"Bucks County, PA",False
+1138,"Weymouth, MA",False
+1139,"Watford, England, United Kingdom",False
+1140,"West Yorkshire, England, United Kingdom",False
+1141,"Sault Ste. Marie, Ontario, Canada",False
+1142,"Dallas County, TX",False
+1143,"Austin, Texas Metropolitan Area",False
+1144,"Sandusky, MI",False
+1145,"New Westminster, British Columbia, Canada",False
+1146,Los Angeles Metropolitan Area,False
+1147,"South Bank, England, United Kingdom",False
+1148,"Dimondale, MI",False
+1149,"Calabasas, CA",False
+1150,"Bollington, England, United Kingdom",False
+1151,"Denton, TX",False
+1152,"Green Oaks, IL",False
+1153,"Brentwood, TN",False
+1154,"Chatham, England, United Kingdom",False
+1155,"Cecil, AR",False
+1156,"Hazelwood, MO",False
+1157,"Tower Hamlets, England, United Kingdom",False
+1158,"Newton-le-Willows, England, United Kingdom",False
+1159,"Richmond, Victoria, Australia",False
+1160,"Reading, England, United Kingdom",False
+1161,Greater St. Louis,False
+1162,"Surrey, British Columbia, Canada",False
+1163,"Florida, NY",False
+1164,"Cranberry Township, PA",False
+1165,"Sydney Olympic Park, New South Wales, Australia",False
+1166,"Falmouth, MA",False
+1167,"Weston, FL",False
+1168,"New Albany, OH",False
+1169,"Upper Cwmbran, Wales, United Kingdom",False
+1170,"Wayne, NJ",False
+1171,"St. Albans, England, United Kingdom",False
+1172,"Rossendale, England, United Kingdom",False
+1173,"Eden, NC",False
+1174,"Lancaster, OH",False
+1175,"Tredegar, Wales, United Kingdom",False
+1176,"Boulder City, NV",False
+1177,"Winchester, MA",False
+1178,"Cody, WY",False
+1179,"Youngstown, OH",False
+1180,"Newburgh, IN",False
+1181,"Meriden, CT",False
+1182,"Hertfordshire, England, United Kingdom",False
+1183,"Plainfield, CT",False
+1184,"Greenwood, SC",False
+1185,"Stafford, VA",False
+1186,"Booneville, AR",False
+1187,"Milton, MA",False
+1188,"Cannon Falls, MN",False
+1189,"Sarasota, FL",False
+1190,"Howell, MI",False
+1191,"Towson, MD",False
+1192,"Durham, England, United Kingdom",False
+1193,"Teddington, England, United Kingdom",False
+1194,"University Park, PA",False
+1195,"McMinnville, OR",False
+1196,"Fairfield, CT",False
+1197,"Aurora, MN",False
+1198,"Kearney, NE",False
+1199,"Lander, WY",False
+1200,"Kyle, SD",False
+1201,"Wanblee, SD",False
+1202,"Akron, OH",False
+1203,"Alberta, Canada",False
+1204,North Port-Sarasota Area,False
+1205,"Grosse Pointe Woods, MI",False
+1206,"Decatur, IL",False
+1207,"Melville, NY",False
+1208,"Yarmouth, ME",False
+1209,"Brick, NJ",False
+1210,"Lakewood, NJ",False
+1211,"Upper Arlington, OH",False
+1212,"Oxfordshire, England, United Kingdom",False
+1213,"Stratford-upon-Avon, England, United Kingdom",False
+1214,"Louisville, CO",False
+1215,"New Castle County, DE",False
+1216,"Albany, New York Metropolitan Area",False
+1217,"Glasgow City, Scotland, United Kingdom",False
+1218,"Ridgefield, NJ",False
+1219,"Round Rock, TX",False
+1220,"Walnut, IA",False
+1221,"Peru, IN",False
+1222,"Inglewood, CA",False
+1223,"American Fork, UT",False
+1224,"Prahran, Victoria, Australia",False
+1225,"Oceanside, NY",False
+1226,"Warren, OH",False
+1227,"Newmarket, Ontario, Canada",False
+1228,"Morristown, VT",False
+1229,"Brockton, MA",False
+1230,"Nicholasville, KY",False
+1231,"State College, PA",False
+1232,"Kansas City, KS",False
+1233,"Lake Mary, FL",False
+1234,"Whitehouse Station, NJ",False
+1235,"Maitland, FL",False
+1236,"Warren County, NJ",False
+1237,"Westminster, CO",False
+1238,"North Reading, MA",False
+1239,"Holmdel, NJ",False
+1240,"Bay Lake, FL",False
+1241,"College Park, MD",False
+1242,"Naples, FL",False
+1243,"Lebanon, OH",False
+1244,"Chesterfield, MO",False
+1245,"Littleton, MA",False
+1246,"Riverside County, CA",False
+1247,United Kingdom,False
+1248,"Thousand Oaks, CA",False
+1249,"Houston, AL",False
+1250,"Brookville, NY",False
+1251,"Bernardsville, NJ",False
+1252,"Coventry, England, United Kingdom",False
+1253,"Elkton, MD",False
+1254,"Port Washington, NY",False
+1255,"Gloucestershire, England, United Kingdom",False
+1256,"Rancho Cordova, CA",False
+1257,"Hopkinton, MA",False
+1258,"Libertyville, IL",False
+1259,"Rochdale, England, United Kingdom",False
+1260,"Middletown, PA",False
+1261,"Creve Coeur, MO",False
+1262,"Thatcham, England, United Kingdom",False
+1263,"Draper, UT",False
+1264,"Novi, MI",False
+1265,"Plainsboro, NJ",False
+1266,"Chatham, NJ",False
+1267,"Pittsboro, NC",False
+1268,"Shoreview, MN",False
+1269,"Bullhead City, AZ",False
+1270,"Kenai, AK",False
+1271,"Hinesville, GA",False
+1272,"Middlebury, VT",False
+1273,"St Charles, IL",False
+1274,"Hermiston, OR",False
+1275,"Neath Port Talbot, Wales, United Kingdom",False
+1276,"Waltham Cross, England, United Kingdom",False
+1277,"Meridian, ID",False
+1278,"Liberty, SC",False
+1279,"Brookings, SD",False
+1280,"Webster, SD",False
+1281,"Pearland, TX",False
+1282,"Queens County, NY",False
+1283,"Valhalla, NY",False
+1284,"Pomona, CA",False
+1285,"Townsend, DE",False
+1286,"St Georges, DE",False
+1287,"Byron Center, MI",False
+1288,"Astoria, OR",False
+1289,"Swindon, England, United Kingdom",False
+1290,"Schenectady, NY",False
+1291,"Vicksburg, MS",False
+1292,"Twinsburg, OH",False
+1293,"Pierre, SD",False
+1294,"Houma, LA",False
+1295,"Wenatchee, WA",False
+1296,"Rogers, AR",False
+1297,"Oregon, United States",False
+1298,"Southport, England, United Kingdom",False
+1299,"Urbandale, IA",False
+1300,"Beloeil, Quebec, Canada",False
+1301,"Browns Mills, NJ",False
+1302,"Medicine Hat, Alberta, Canada",False
+1303,"Great Falls, MT",False
+1304,"Streetsboro, OH",False
+1305,"Hemel Hempstead, England, United Kingdom",False
+1306,"Richmond, IN",False
+1307,"Meadow Lake, Saskatchewan, Canada",False
+1308,"Brentford, England, United Kingdom",False
+1309,"Orange County, CA",False
+1310,"Westfield Center, OH",False
+1311,Greater Sioux Falls Area,False
+1312,"Winter Garden, FL",False
+1313,"Berkeley, NJ",False
+1314,"Dollard-des-Ormeaux, Quebec, Canada",False
+1315,"East Windsor, NJ",False
+1316,"Lakewood, OH",False
+1317,"Ottumwa, IA",False
+1318,"Washington Highlands, MD",False
+1319,"Warrenton, VA",False
+1320,Cincinnati Metropolitan Area,False
+1321,"Stevenage, England, United Kingdom",False
+1322,"Cheshire, England, United Kingdom",False
+1323,"Dublin, OH",False
+1324,"Mountlake Terrace, WA",False
+1325,"Creedmoor, NC",False
+1326,"North Wales, PA",False
+1327,"North Sioux City, SD",False
+1328,"Culpeper, VA",False
+1329,"Bethpage, NY",False
+1330,"Olds, Alberta, Canada",False
+1331,"West Valley City, UT",False
+1332,"Shellbrook, Saskatchewan, Canada",False
+1333,"Swift Current, Saskatchewan, Canada",False
+1334,"New Boston, ME",False
+1335,"Portsmouth, VA",False
+1336,"Hermitage, TN",False
+1337,"Devens, MA",False
+1338,"Port Chester, NY",False
+1339,"North Liberty, NC",False
+1340,"Rio Rancho, NM",False
+1341,"Canton, MI",False
+1342,"Oldbury, England, United Kingdom",False
+1343,"Ballston Spa, NY",False
+1344,"Fallon, MT",False
+1345,"Windsor, CT",False
+1346,"Universal City, CA",False
+1347,"Granger, IA",False
+1348,"Baltimore County, MD",False
+1349,"Sandy, UT",False
+1350,"Shrewsbury, MA",False
+1351,"Sandy Springs, GA",False
+1352,"Lawrence, KS",False
+1353,"Toowong, Queensland, Australia",False
+1354,"Auburn, New South Wales, Australia",False
+1355,"Oklahoma County, OK",False
+1356,"North Ryde, New South Wales, Australia",False
+1357,"Sandridge, England, United Kingdom",False
+1358,"Westport, CT",False
+1359,"Pompano Beach, FL",False
+1360,"Georgetown, TX",False
+1361,Kansas City Metropolitan Area,False
+1362,"Lenexa, KS",False
+1363,"Merrillville, IN",False
+1364,"Dothan, AL",False
+1365,"Wyandotte, MI",False
+1366,"Arkansas, United States",False
+1367,"Haywards Heath, England, United Kingdom",False
+1368,"Multnomah County, OR",False
+1369,"Piedmont, CA",False
+1370,"Sunrise, FL",False
+1371,"State Farm, VA",False
+1372,"Canonsburg, PA",False
+1373,"Upper Darby, PA",False
+1374,"Pembroke, Ontario, Canada",False
+1375,"Summerside, Prince Edward Island, Canada",False
+1376,"Elliot Lake, Ontario, Canada",False
+1377,"Joliette, Quebec, Canada",False
+1378,"Victoria, Manitoba, Canada",False
+1379,"Mascouche, Quebec, Canada",False
+1380,"Parksville, British Columbia, Canada",False
+1381,"Oshawa, Ontario, Canada",False
+1382,"Grand Falls-Windsor, Newfoundland and Labrador, Canada",False
+1383,"Tofield, Alberta, Canada",False
+1384,"Eagle, ID",False
+1385,"Newcastle-upon-Tyne, England, United Kingdom",False
+1386,"Burlington, Ontario, Canada",False
+1387,"Olathe, KS",False
+1388,"Oaks, PA",False
+1389,"Aliso Viejo, CA",False
+1390,"Sharon Hill, PA",False
+1391,"Mansfield, TX",False
+1392,"Stoughton, MA",False
+1393,"Ciudad Juárez, Chihuahua, Mexico",False
+1394,"Ayer, MA",False
+1395,"Barton, Australian Capital Territory, Australia",False
+1396,"Bridgeville, PA",False
+1397,"Glendale, WI",False
+1398,"Huntersville, NC",False
+1399,"Bellevue, PA",False
+1400,"Breedon on the Hill, England, United Kingdom",False
+1401,"Waukegan, IL",False
+1402,"Kidlington, England, United Kingdom",False
+1403,"Fort McMurray, Alberta, Canada",False
+1404,"Atherstone, England, United Kingdom",False
+1405,"Haldimand County, Ontario, Canada",False
+1406,"Rutherford, NJ",False
+1407,"Farmers Branch, TX",False
+1408,"Northfield, IL",False
+1409,"Muscatine, IA",False
+1410,"Newark, CA",False
+1411,"Vienna, VA",False
+1412,"Kew, England, United Kingdom",False
+1413,"Woodlawn, MD",False
+1414,"Wallingford, England, United Kingdom",False
+1415,"Dandenong, Victoria, Australia",False
+1416,"Glen Mills, PA",False
+1417,"Lakeville, MN",False
+1418,"Clearwater, FL",False
+1419,"Jericho, NY",False
+1420,"Irlam, England, United Kingdom",False
+1421,"Cranbury, NJ",False
+1422,"Basking Ridge, NJ",False
+1423,"Hopkins, MN",False
+1424,"Independence, OH",False
+1425,"Fairfield, OH",False
+1426,"Smithfield, RI",False
+1427,"Menands, NY",False
+1428,"México, Mexico",False
+1429,"Brossard, Quebec, Canada",False
+1430,"Sherbrooke, Quebec, Canada",False
+1431,"Commerce, CA",False
+1432,"Mount Laurel, NJ",False
+1433,"Fresno, CA",False
+1434,"Bridgeview, IL",False
+1435,"Dulles, VA",False
+1436,"Providence County, RI",False
+1437,"New Carrollton, MD",False
+1438,"Winnetka, IL",False
+1439,"North Charleston, SC",False
+1440,"Maple Valley, WA",False
+1441,"Tustin, CA",False
+1442,"Rosedale, MD",False
+1443,"Henderson, NV",False
+1444,Greater Phoenix Area,False
+1445,"Farmington, CT",False
+1446,"Pleasant Prairie, WI",False
+1447,"Cheshire, CT",False
+1448,"Bloomington, MN",False
+1449,"Carseldine, Queensland, Australia",False
+1450,"Shildon, England, United Kingdom",False
+1451,"Northamptonshire, England, United Kingdom",False
+1452,"Malmesbury, England, United Kingdom",False
+1453,"New Cumberland, PA",False
+1454,"Covington, KY",False
+1455,"Portsmouth, NH",False
+1456,"Kingston, RI",False
+1457,"Kissimmee, FL",False
+1458,"Upper St Clair, PA",False
+1459,"Staines-upon-Thames, England, United Kingdom",False
+1460,"Hartford County, CT",False
+1461,"Amelia, OH",False
+1462,"Cumberland, RI",False
+1463,"Whitchurch-Stouffville, Ontario, Canada",False
+1464,"Miramar, FL",False
+1465,"Fort Lee, NJ",False
+1466,"Middle Paxton, PA",False
+1467,"Bedfordshire, England, United Kingdom",False
+1468,"East Sussex, England, United Kingdom",False
+1469,"Mahwah, NJ",False
+1470,"Warrendale, PA",False
+1471,"South Lanarkshire, Scotland, United Kingdom",False
+1472,"Magog, Quebec, Canada",False
+1473,"Langley, British Columbia, Canada",False
+1474,"Lynchburg, VA",False
+1475,"Brook Park, OH",False
+1476,"Newton Abbot, England, United Kingdom",False
+1477,"Uddingston, Scotland, United Kingdom",False
+1478,"Chesapeake, VA",False
+1479,"Kemmerer, WY",False
+1480,"Wakefield, MA",False
+1481,"Pleasant Grove, UT",False
+1482,Miami-Fort Lauderdale Area,False
+1483,"Katy, TX",False
+1484,"McDonough, GA",False
+1485,"Wembley Park, England, United Kingdom",False
+1486,"Mesa, AZ",False
+1487,"Menomonee Falls, WI",False
+1488,"Tarrant County, TX",False
+1489,"Rochester Hills, MI",False
+1490,"Saukville, WI",False
+1491,"Newcastle, New South Wales, Australia",False
+1492,"Linthicum Heights, MD",False
+1493,"Spartanburg, SC",False
+1494,"Gig Harbor, WA",False
+1495,"Wheaton, IL",False
+1496,"British Columbia, Canada",False
+1497,"South Carolina, United States",False
+1498,"Regina, Saskatchewan, Canada",False
+1499,"Texas City, TX",False
+1500,"Solon, OH",False
+1501,"Pearl River, NY",False
+1502,"Royal Tunbridge Wells, England, United Kingdom",False
+1503,"Medina, OH",False
+1504,"Ephrata, PA",False
+1505,"Kenmore, WA",False
+1506,"Totowa, NJ",False
+1507,"Pipersville, PA",False
+1508,"Malvern, England, United Kingdom",False
+1509,"Bridgend, Wales, United Kingdom",False
+1510,"Stourport-on-Severn, England, United Kingdom",False
+1511,"San Bernardino County, CA",False
+1512,"Green Bay, Wisconsin Metropolitan Area",False
+1513,"Ashby-de-la-Zouch, England, United Kingdom",False
+1514,"Paisley, Scotland, United Kingdom",False
+1515,"Flitwick, England, United Kingdom",False
+1516,"Stanton, TN",False
+1517,"Oshkosh, NE",False
+1518,"Doylestown, PA",False
+1519,"Bath, ME",False
+1520,"Bristol, TN",False
+1521,"Cumming, GA",False
+1522,"Vernon Hills, IL",False
+1523,"Galveston, TX",False
+1524,"Plantation, FL",False
+1525,"White Rock, British Columbia, Canada",False
+1526,"Amherstburg, Ontario, Canada",False
+1527,"Hoffman Estates, IL",False
+1528,"Wigan, England, United Kingdom",False
+1529,"Fontana, CA",False
+1530,"Port Macquarie, New South Wales, Australia",False
+1531,"Avon, CT",False
+1532,"Repentigny, Quebec, Canada",False
+1533,"Revelstoke, British Columbia, Canada",False
+1534,"Tracadie-Sheila, New Brunswick, Canada",False
+1535,"Oshkosh, WI",False
+1536,"Ladysmith, British Columbia, Canada",False
+1537,"Berkeley, CA",False
+1538,"Brookfield, CT",False
+1539,"Wood Dale, IL",False
+1540,"Bellevue, NE",False
+1541,"Chester, PA",False
+1542,"Butler, PA",False
+1543,"Wheeling, WV",False
+1544,"The Woodlands, TX",False
+1545,"Helena, MT",False
+1546,"Marlboro, MA",False
+1547,"Fairport, NY",False
+1548,"El Cerrito, CA",False
+1549,"Linthicum, MD",False
+1550,"Cornwall, Ontario, Canada",False
+1551,"Sterling, OH",False
+1552,"Buffalo Grove, IL",False
+1553,"Lincolnshire, IL",False
+1554,"Solano County, CA",False
+1555,"Team Valley Trading Estate, England, United Kingdom",False
+1556,"Cedar Park, TX",False
+1557,"South London, England, United Kingdom",False
+1558,"Liverpool, NY",False
+1559,"Oro Valley, AZ",False
+1560,"Florence, AL",False
+1561,"Carlisle, PA",False
+1562,"Sedgefield, England, United Kingdom",False
+1563,"Swanley, England, United Kingdom",False
+1564,"Greensburg, IN",False
+1565,"New Kent, VA",False
+1566,"East Brunswick, NJ",False
+1567,"Poway, CA",False
+1568,"Doral, FL",False
+1569,"Greater Toronto Area, Canada",False
+1570,"Rensselaer, NY",False
+1571,"Allen, TX",False
+1572,"Kent, WA",False
+1573,"Brookline, MA",False
+1574,"Albert, KS",False
+1575,"Warrington, England, United Kingdom",False
+1576,"Bretherton, England, United Kingdom",False
+1577,"Center Valley, PA",False
+1578,"Suffern, NY",False
+1579,"Iowa City, IA",False
+1580,"Wilton Center, CT",False
+1581,"Red Wing, MN",False
+1582,"Woking, England, United Kingdom",False
+1583,"Shirebrook, England, United Kingdom",False
+1584,"Mcmahons Point, New South Wales, Australia",False
+1585,"Balzac, Alberta, Canada",False
+1586,"Cabin John, MD",False
+1587,"Springdale, AR",False
+1588,"Newport, RI",False
+1589,"Monroe, MI",False
+1590,"Corona, CA",False
+1591,"Dalton, GA",False
+1592,"Harwood Heights, IL",False
+1593,"Cartersville, GA",False
+1594,Greater Nottingham,False
+1595,"Paramus, NJ",False
+1596,"Morris Plains, NJ",False
+1597,"San Rafael, CA",False
+1598,"Easton, PA",False
+1599,"Campbell, CA",False
+1600,"North Little Rock, AR",False
+1601,"Orland Park, IL",False
+1602,Greater Leicester Area,False
+1603,"Concord, MA",False
+1604,"Lytham St. Anne’s, England, United Kingdom",False
+1605,"Golden, CO",False
+1606,"Bayonne, NJ",False
+1607,"Fayetteville, North Carolina Metropolitan Area",False
+1608,"Port Sulphur, LA",False
+1609,"United, LA",False
+1610,"Berne, OH",False
+1611,"Sharon, MA",False
+1612,"Corpus Christi, TX",False
+1613,"Elmwood Park, NJ",False
+1614,"Pawtucket, RI",False
+1615,"Glenwillow, OH",False
+1616,"South Portland, ME",False
+1617,"Nuremberg, PA",False
+1618,"Summit, IL",False
+1619,"Estes Park, CO",False
+1620,"Saint-Lambert-de-Lévis, Quebec, Canada",False
+1621,"Wailuku, HI",False
+1622,"The Colony, TX",False
+1623,"Chula Vista, CA",False
+1624,"East Lake-Orient Park, FL",False
+1625,"Tishomingo, OK",False
+1626,"Stratford, Ontario, Canada",False
+1627,"Flagstaff, AZ",False
+1628,"East Hartford, CT",False
+1629,"Lewistown, PA",False
+1630,"Newtown, PA",False
+1631,"Summerville, SC",False
+1632,"Bradford, England, United Kingdom",False
+1633,"Redmond, OR",False
+1634,"Marshall, NC",False
+1635,"Reynoldsburg, OH",False
+1636,"Campsey Ash, England, United Kingdom",False
+1637,"Springfield, OR",False
+1638,"Norwich, NY",False
+1639,"Kirtland, NM",False
+1640,"Rio Bravo, TX",False
+1641,"Brent, England, United Kingdom",False
+1642,"Strong, ME",False
+1643,"Lakeview, IL",False
+1644,"Traverse City, MI",False
+1645,"Oak Park, CA",False
+1646,"Woodridge, IL",False
+1647,"Roseburg, OR",False
+1648,"Whitehall, PA",False
+1649,"Meadows of Dan, VA",False
+1650,"Plaquemine, LA",False
+1651,"Rayland, OH",False
+1652,"Trussville, AL",False
+1653,"Joplin, MO",False
+1654,"Smithfield, VA",False
+1655,"Travis Field, CA",False
+1656,"Upton, NY",False
+1657,"Putnam, CT",False
+1658,"Madras, OR",False
+1659,"Garden City, NY",False
+1660,"Cheadle, England, United Kingdom",False
+1661,"Sugar Land, TX",False
+1662,"Fountain, CO",False
+1663,"Theale, England, United Kingdom",False
+1664,"Durham, NY",False
+1665,"Southampton, NY",False
+1666,"Chatswood, New South Wales, Australia",False
+1667,"Newbury, England, United Kingdom",False
+1668,"Bromley, KY",False
+1669,"Hartwell, GA",False
+1670,"Mifflintown, PA",False
+1671,"Miramichi, New Brunswick, Canada",False
+1672,"Mechanicsburg, PA",False
+1673,"Ceres, CA",False
+1674,"Lincoln, RI",False
+1675,"Homewood, AL",False
+1676,"Lee-on-the-Solent, England, United Kingdom",False
+1677,"Mexicali, Baja California, Mexico",False
+1678,"Greencastle, IN",False
+1679,"Marysville, OH",False
+1680,"Erie, PA",False
+1681,"Bloomer, WI",False
+1682,"Clarksville, TN",False
+1683,"Wawa, PA",False
+1684,"Redstone Arsenal, AL",False
+1685,"Rancho Mirage, CA",False
+1686,"Grand Forks, ND",False
+1687,"Charlotte, AR",False
+1688,"Mobile, AL",False
+1689,"Wayland, MA",False
+1690,"Sparta, NC",False
+1691,"Redding, CA",False
+1692,"Pickerington, OH",False
+1693,"Stockton, CA",False
+1694,"New Freedom, PA",False
+1695,"San Luis Obispo County, CA",False
+1696,"San Carlos, CA",False
+1697,"Thornton, CO",False
+1698,"Salford, England, United Kingdom",False
+1699,"Harrisburg, OH",False
+1700,"Campbelltown, New South Wales, Australia",False
+1701,"Worthington, OH",False
+1702,"Palm Beach County, FL",False
+1703,"Berea, KY",False
+1704,"Edgemoor, DE",False
+1705,"Beale Air Force Base, CA",False
+1706,"Hibbing, MN",False
+1707,"Foster City, CA",False
+1708,"Shelton, CT",False
+1709,"Leonia, NJ",False
+1710,"Bridgewater, CT",False
+1711,"Stafford Springs, CT",False
+1712,"Peoria, IL",False
+1713,Greater Plymouth Area,False
+1714,"Victoria, IL",False
+1715,"Leicestershire, England, United Kingdom",False
+1716,"Whitechapel, England, United Kingdom",False
+1717,"Harrow, England, United Kingdom",False
+1718,"Grand Forks, British Columbia, Canada",False
+1719,"Springfield, IL",False
+1720,"Tullahoma, TN",False
+1721,"Somerset, KY",False
+1722,"Ada, OK",False
+1723,"New Bern, NC",False
+1724,"Plympton, England, United Kingdom",False
+1725,"Lavaltrie, Quebec, Canada",False
+1726,"La Porte, IN",False
+1727,"Aylesford, England, United Kingdom",False
+1728,"Brainerd, MN",False
+1729,"Luckey, OH",False
+1730,"Palmdale, CA",False
+1731,"Fayetteville, AR",False
+1732,"Centreville, VA",False
+1733,"Tippecanoe County, IN",False
+1734,"Carson City, NV",False
+1735,"Sible Hedingham, England, United Kingdom",False
+1736,"Pacifica, CA",False
+1737,"El Mirage, AZ",False
+1738,"Watsonville, CA",False
+1739,"Watonga, OK",False
+1740,"Gettysburg, PA",False
+1741,"Santa Clara County, CA",False
+1742,"Canby, MN",False
+1743,"Bloomington, IL",False
+1744,"Peterborough, Ontario, Canada",False
+1745,"Heath, OH",False
+1746,"Chestnut Ridge, NY",False
+1747,"Delaware, United States",False
+1748,"South Milwaukee, WI",False
+1749,"Downers Grove, IL",False
+1750,"New Hampshire, United States",False
+1751,"Stafford, TX",False
+1752,"Vandenberg Village, CA",False
+1753,"Nevada, United States",False
+1754,"Perrysburg, OH",False
+1755,"Annapolis, IL",False
+1756,"Thompson, Manitoba, Canada",False
+1757,"Boone, NC",False
+1758,"Berkeley, MO",False
+1759,"Fairfield County, CT",False
+1760,"Greater Napanee, Ontario, Canada",False
+1761,"Norwich, England, United Kingdom",False
+1762,"Norfolk, England, United Kingdom",False
+1763,"Pocatello, ID",False
+1764,"Waterloo, England, United Kingdom",False
+1765,"Millsboro, DE",False
+1766,"Scoresby, Victoria, Australia",False
+1767,"Minerva Park, OH",False
+1768,"Albert Lea, MN",False
+1769,"Gainesville, FL",False
+1770,"Midlothian, TX",False
+1771,"Valley Center, KS",False
+1772,"Rifle, CO",False
+1773,"Plain City, OH",False
+1774,"Greater Norwich Area, United Kingdom",False
+1775,"Paso Robles, CA",False
+1776,"Rowlett, TX",False
+1777,"Midland, TX",False
+1778,"Kingston, Ontario, Canada",False
+1779,"Hamilton, OH",False
+1780,"New London, CT",False
+1781,"Hialeah, FL",False
+1782,"Milan, IL",False
+1783,"Lake Darby, OH",False
+1784,"Hanover, NH",False
+1785,"Minot, ND",False
+1786,"Fort Benning, GA",False
+1787,"Mullica Hill, NJ",False
+1788,"Lithopolis, OH",False
+1789,"Salem, VA",False
+1790,"Goodyear, AZ",False
+1791,"Newberry, MI",False
+1792,"The Home, England, United Kingdom",False
+1793,"Bouctouche, New Brunswick, Canada",False
+1794,"Acoma Pueblo, NM",False
+1795,"Iowa, United States",False
+1796,"Equity, OH",False
+1797,"North Palm Beach, FL",False
+1798,"Santa Barbara, CA",False
+1799,"Springfield, Illinois Metropolitan Area",False
+1800,"Folsom, CA",False
+1801,"Florenceville-Bristol, New Brunswick, Canada",False
+1802,"Glenview, IL",False
+1803,"Oneonta, NY",False
+1804,"Enfield, England, United Kingdom",False
+1805,"Hickory, NC",False
+1806,"Lake Shore, SC",False
+1807,"Hagerstown, MD",False
+1808,"Langley Forest, VA",False
+1809,Greater Roanoke Area,False
+1810,"Pelham, AL",False
+1811,"Milford, OH",False
+1812,"West End, England, United Kingdom",False
+1813,"Quedgeley, England, United Kingdom",False
+1814,"Worthington, MN",False
+1815,"Mountain View, MO",False
+1816,"Scarborough, Ontario, Canada",False
+1817,"Middlesex County, NJ",False
+1818,"Germantown, WI",False
+1819,"Rapid City, SD",False
+1820,"Staunton, VA",False
+1821,"Bartlesville, OK",False
+1822,"Media, PA",False
+1823,"Marathon, Ontario, Canada",False
+1824,"Sellersburg, IN",False
+1825,"Bolingbrook, IL",False
+1826,"Swanwick, England, United Kingdom",False
+1827,"Wenham, MA",False
+1828,"Stony Brook, NY",False
+1829,"Belmont, Victoria, Australia",False
+1830,"Martinez, CA",False
+1831,"Warren, PA",False
+1832,"Atmore, AL",False
+1833,"Genoa, NV",False
+1834,"Delhi, Ontario, Canada",False
+1835,"Ridgefield Park, NJ",False
+1836,"Edina, MN",False
+1837,"Pasco, WA",False
+1838,"Boardman, OH",False
+1839,"Palm Beach Gardens, FL",False
+1840,"Woughton on the Green, England, United Kingdom",False
+1841,"Ellsworth, ME",False
+1842,"Waller, TX",False
+1843,"Clemson, SC",False
+1844,"Farmington, NM",False
+1845,"West Pittsburg, PA",False
+1846,"Monsey, NY",False
+1847,"Gainesville, GA",False
+1848,"West Virginia, United States",False
+1849,"Rockford, MI",False
+1850,"Streeterville, IL",False
+1851,"Barnsley, England, United Kingdom",False
+1852,"Watertown, MA",False
+1853,"Bengaluru East, Karnataka, India",False
+1854,"Westlake, OH",False
+1855,"Kalamazoo, MI",False
+1856,"Minden, NV",False
+1857,"Avonmouth, England, United Kingdom",False
+1858,"Shanghai, VA",False
+1859,"Apple Valley, CA",False
+1860,"Asbury, NJ",False
+1861,"Westminster, CA",False
+1862,"Strongsville, OH",False
+1863,"Coquitlam, British Columbia, Canada",False
+1864,"Wakefield, England, United Kingdom",False
+1865,"Owings, MD",False
+1866,"Bedminster, NJ",False
+1867,"Howell, NJ",False
+1868,"Minnesota City, MN",False
+1869,"Houghton, MI",False
+1870,"Glen Burnie, MD",False
+1871,"Milan, Lombardy, Italy",False
+1872,"Groveport, OH",False
+1873,"Millville, CA",False
+1874,"Spalding, England, United Kingdom",False
+1875,"Los Altos, CA",False
+1876,"Port Orchard, WA",False
+1877,"Little Elm, TX",False
+1878,"Darwin, Northern Territory, Australia",False
+1879,"Warrenville, IL",False
+1880,"Moline, IL",False
+1881,"Romulus, MI",False
+1882,"Buffalo, MN",False
+1883,Omaha Metropolitan Area,False
+1884,"Buck, PA",False
+1885,"Katoomba, New South Wales, Australia",False
+1886,"St John’s, Newfoundland and Labrador, Canada",False
+1887,"Riverlea, OH",False
+1888,"Agency, IA",False
+1889,"Jamestown, NY",False
+1890,"Dartford, England, United Kingdom",False
+1891,"Moses Lake, WA",False
+1892,"Barbican, England, United Kingdom",False
+1893,"Attica, OH",False
+1894,"Lake City, MN",False
+1895,"Tunbridge Wells, England, United Kingdom",False
+1896,"Saint Asaph Business Park, Wales, United Kingdom",False
+1897,"Zelienople, PA",False
+1898,"Hailey, England, United Kingdom",False
+1899,"Estacada, OR",False
+1900,"Glendale, AZ",False
+1901,"Longview, TX",False
+1902,"Nellis AFB, NV",False
+1903,"Etobicoke, Ontario, Canada",False
+1904,"Alabama, United States",False
+1905,"Avenue, MD",False
+1906,"Espanola, NM",False
+1907,"Zwolle, LA",False
+1908,"West Point, PA",False
+1909,"Greensburg, PA",False
+1910,"Meyer Camp, HI",False
+1911,"Farnham, Quebec, Canada",False
+1912,"Ames, IA",False
+1913,"Edwards, CA",False
+1914,"Lebanon, PA",False
+1915,"Hyde Park, NY",False
+1916,"Monterey, CA",False
+1917,"Greeley, CO",False
+1918,"Marathon, FL",False
+1919,"Mansfield, OH",False
+1920,"Modesto, CA",False
+1921,"Houston, DE",False
+1922,"Brisbane, CA",False
+1923,"Saint-Laurent, Manitoba, Canada",False
+1924,"Griffith, New South Wales, Australia",False
+1925,"Timmins, Ontario, Canada",False
+1926,Greater Seattle Area,False
+1927,"San Juan, TX",False
+1928,"Tewksbury, MA",False
+1929,"Suffolk, VA",False
+1930,"Wisconsin, United States",False
+1931,"Coraopolis, PA",False
+1932,"Castro Valley, CA",False
+1933,"Norman, OK",False
+1934,"Verden, OK",False
+1935,"Berlin, NJ",False
+1936,"Olympia, WA",False
+1937,"Marble Cliff, OH",False
+1938,"Matthews, NC",False
+1939,"Lansing, IL",False
+1940,"Burwood, Victoria, Australia",False
+1941,"Fayette, MS",False
+1942,"Normal, IL",False
+1943,"West Hollywood, CA",False
+1944,"Mays Landing, NJ",False
+1945,"Troy, OH",False
+1946,"St Croix Falls, WI",False
+1947,"Laverton North, Victoria, Australia",False
+1948,"Bowling Green, OH",False
+1949,"Minnesota Lake, MN",False
+1950,"Ruston, LA",False
+1951,"Fredericton, New Brunswick, Canada",False
+1952,"Owatonna, MN",False
+1953,"Didcot, England, United Kingdom",False
+1954,"Pottsville, PA",False
+1955,"Fort Walton Beach, FL",False
+1956,"Sun Prairie Town, WI",False
+1957,"Fishersville, VA",False
+1958,"Parker, TX",False
+1959,"Ashland, OH",False
+1960,"Brooklyn, OH",False
+1961,"Broussard, LA",False
+1962,"West Drayton, England, United Kingdom",False
+1963,"Wilkes-Barre, PA",False
+1964,"Wesley Chapel, FL",False
+1965,"Hurlburt Field, FL",False
+1966,"Westwood, MA",False
+1967,"Michigamme, MI",False
+1968,Modesto-Merced Area,False
+1969,"Middleton, MA",False
+1970,"Bakersfield, CA",False
+1971,"White Oak, NC",False
+1972,"Delavan, WI",False
+1973,"Mankato, MN",False
+1974,"Redditch, England, United Kingdom",False
+1975,"Vermont Ventures, VT",False
+1976,"Gallatin, TN",False
+1977,"South Burlington, VT",False
+1978,"Washington Court, MD",False
+1979,"Wales, United Kingdom",False
+1980,"Fergus Falls, MN",False
+1981,"Groton, CT",False
+1982,"Lanham, MD",False
+1983,"Charleston, South Carolina Metropolitan Area",False
+1984,"Abington, MA",False
+1985,"Chiasson Office, New Brunswick, Canada",False
+1986,"Marina del Rey, CA",False
+1987,"Eau Claire, WI",False
+1988,"Palmerston City, Northern Territory, Australia",False
+1989,"Miramar Beach, FL",False
+1990,"West McLean, VA",False
+1991,"La Mirada, CA",False
+1992,"Milford, NH",False
+1993,"Hazleton, PA",False
+1994,"Williston, ND",False
+1995,"Madison, IN",False
+1996,"Steelville, MO",False
+1997,"Melissa, TX",False
+1998,"Athens, TN",False
+1999,"Walpole, NH",False
+2000,"Golden Hills, MI",False
+2001,"Cape Canaveral, FL",False
+2002,"Champaign, IL",False
+2003,"Dryden, Ontario, Canada",False
+2004,"Surry Hills, New South Wales, Australia",False
+2005,"Sheboygan, WI",False
+2006,"East Kilbride, Scotland, United Kingdom",False
+2007,"Voorhees, NJ",False
+2008,"Bromley Green, England, United Kingdom",False
+2009,"Chester, England, United Kingdom",False
+2010,"Manchester Area, United Kingdom",False
+2011,"Swansea, Wales, United Kingdom",False
+2012,"International Falls, MN",False
+2013,"Arizona, United States",False
+2014,"Warwickshire, England, United Kingdom",False
+2015,"Atlantis, FL",False
+2016,"Delhi, NY",False
+2017,"Ipswich, England, United Kingdom",False
+2018,"Hartford, NY",False
+2019,"Oldsmar, FL",False
+2020,"Ardencroft, DE",False
+2021,"Clinton, NJ",False
+2022,"Lincoln, Nebraska Metropolitan Area",False
+2023,"Marinette, WI",False
+2024,"Sherwood, OR",False
+2025,"Wheeler Air Force Base, HI",False
+2026,"Glendale, KY",False
+2027,"Saint-Joseph-de-Beauce, Quebec, Canada",False
+2028,"Middletown, DE",False
+2029,"Bristol-London, Ontario, Canada",False
+2030,"Enola, PA",False
+2031,"Illinois City, IL",False
+2032,"Patterson, OH",False
+2033,"Southbury, CT",False
+2034,"Nutley, NJ",False
+2035,"Mandan, ND",False
+2036,"Grants, NM",False
+2037,"Everett, MA",False
+2038,"Urbana, IL",False
+2039,"Chambersburg, PA",False
+2040,"Saratoga, CA",False
+2041,"Camberley, England, United Kingdom",False
+2042,"Larkspur, CA",False
+2043,"Holland, MI",False
+2044,"Clifton, WI",False
+2045,"Redhill, England, United Kingdom",False
+2046,"Home, PA",False
+2047,"Edenville, MI",False
+2048,"Shropshire, England, United Kingdom",False
+2049,"Kalispell, MT",False

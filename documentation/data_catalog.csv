@@ -1,0 +1,6 @@
+table_name,role,primary_key,grain
+fact_job_postings,Fact,job_key,One row per job posting
+dim_company,Dimension,company_id,One row per company
+dim_location,Dimension,location_id,One row per location/remote flag
+dim_job_meta,Dimension,job_meta_id,One row per job_type & job_level
+bridge_job_skills,Bridge/Fact,job_key + job_skills,Job skills mapping
