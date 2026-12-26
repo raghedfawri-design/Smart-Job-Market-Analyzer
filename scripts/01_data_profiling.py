@@ -3,7 +3,12 @@
 # DATA ENGINEERING PROJECT
 # STEP 1: DATA PROFILING
 # =====================================================
-
+#أولاً فحصنا البيانات الخام وطلعنا تقرير الـ Profiling
+#كل ملف يطلع منه قاموس صغير (Dictionary)
+#يُضاف إلى results  //
+#يتحول الى DataFrame //
+#ويُنحفظ في reports/data_profiling_report.csv .//
+#بدون فهرس إضافي (index=False)//
 import pandas as pd
 import os
 
@@ -42,7 +47,7 @@ def profile_dataset(name, file_path):
     print(f"DATASET: {name}")
     print("=" * 60)
 
-    if not os.path.exists(file_path):
+    if not os.path.exists(file_path):#الحماية قبل القراءة 
         print("ERROR: File not found!")
         print("Expected location:", file_path)
         return None
@@ -131,7 +136,7 @@ if results:
     report_path = os.path.join(
         REPORT_DIR,
         "data_profiling_report.csv"
-    )
+    ) #كل ملف يطلع منه قاموس صغير (Dict) يُضاف إلى results  //  
 
     summary.to_csv(report_path, index=False)
 

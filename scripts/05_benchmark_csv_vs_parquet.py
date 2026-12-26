@@ -1,4 +1,6 @@
-from pathlib import Path
+#قياس الحجم (stat().st_size)
+#قياس زمن القراءة
+
 import time
 import pandas as pd
 

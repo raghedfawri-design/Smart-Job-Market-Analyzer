@@ -1,5 +1,5 @@
 Dataset,Rows,Columns,Missing Values,Duplicate Rows
 Raw Job Postings,12217,15,1,0
 Raw Job Skills,12217,2,5,0
-Cleaned Job Postings,12216,15,0,0
-Cleaned Job Skills,12212,2,0,0
+Cleaned Job Postings,12216,17,0,0
+Cleaned Job Skills,12211,3,0,0

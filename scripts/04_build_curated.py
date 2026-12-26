@@ -1,3 +1,8 @@
+# data/clean/يقرأ الوظائف والمهارات المنظفة من 
+# (job_key, company_id, location_id, job_meta_id).ويولّد مفاتيح ربط رقمية 
+# Star Schema من 5 ملفات Parquet في data/curated/يبني 
+# bridge_job_skills.ويربط المهارات بالوظائف عبر 
+# documentation/data_catalog.csv يصدّر كتالوج الجداول في  لسهولة التوثيق
 from pathlib import Path
 import pandas as pd
 

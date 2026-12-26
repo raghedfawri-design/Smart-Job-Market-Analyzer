@@ -1,3 +1,11 @@
+#rejectedثانياً طبقنا 10 قواعد جودة وعزلنا أي صف مخالف في مجلد 
+#  بدل ما نحذفه بصمت عشان نقدر نراجعه لاحقاً
+#فحص قبل وبعد (Raw vs Cleaned)
+#Unique Job Link (عدم تكرار المفتاح)
+#وصحة الحقول الأساسية
+#فحص الروابط
+
+
 import pandas as pd
 from pathlib import Path
 

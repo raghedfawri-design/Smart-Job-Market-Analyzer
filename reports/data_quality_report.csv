@@ -1,3 +1,5 @@
+#تقرير الجودة يثبت أن البيانات المنظفة اجتازت جميع القواعد بنسبة 100%
+ (PASS) من حيث التفرد، الاكتمال، صحة الروابط، والتكامل المرجعي بين الوظائف والمهارات
 Dataset,Quality Rule,Status,Details
 Raw Job Postings,Unique Job Link,PASS,Duplicate job links: 0
 Cleaned Job Postings,Unique Job Link,PASS,Duplicate job links: 0
